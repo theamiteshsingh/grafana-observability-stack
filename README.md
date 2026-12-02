@@ -44,9 +44,6 @@ Imported Grafana dashboard:
 
 * Node Exporter Full (ID: 1860)
 
-## Screenshots
-
-(Add screenshots here)
 
 ## Future Improvements
 
